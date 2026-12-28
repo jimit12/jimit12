@@ -1,30 +1,18 @@
 [← Jimit Mehta](https://github.com/jimit12)
 
-# Machine Learning
+# 🧠 Machine Learning
 
-## [Startup profit prediction](https://github.com/jimit12/Startup-Profit-Prediction-with-Multiple-Linear-Regression)
+5. **[Startup Profit Prediction](https://github.com/jimit12/Startup-Profit-Prediction-with-Multiple-Linear-Regression)** · `Python` `scikit-learn` `statsmodels`<br>
+   Models profit using spending and location, then examines R&D spending alone. · [Script](https://github.com/jimit12/Startup-Profit-Prediction-with-Multiple-Linear-Regression/blob/main/multiple_linear_regression%28Dataset%29.py)
 
-Use spending and location to estimate startup profit, then compare the results with a second model that uses only R&D spending. The dataset covers 50 startups.
+6. **[Salary Prediction](https://github.com/jimit12/Salary-Prediction-with-Simple-Linear-Regression)** · `Python` `scikit-learn` `Matplotlib`<br>
+   Estimates salary from years of experience and plots the fit against test data. · [Script](https://github.com/jimit12/Salary-Prediction-with-Simple-Linear-Regression/blob/main/1.py)
 
-[View Python script](https://github.com/jimit12/Startup-Profit-Prediction-with-Multiple-Linear-Regression/blob/main/multiple_linear_regression%28Dataset%29.py)
+7. **[Student Score Prediction](https://github.com/jimit12/student-score-prediction-with-Supervised-ML)** · `Python` `pandas` `scikit-learn`<br>
+   Uses study hours to predict student scores with linear regression. · [Notebook](https://github.com/jimit12/student-score-prediction-with-Supervised-ML/blob/main/TASK1.ipynb)
 
-## [Salary prediction](https://github.com/jimit12/Salary-Prediction-with-Simple-Linear-Regression)
-
-Fit a linear regression to 20 observations and compare the fitted line with the 10 salaries held back for testing. See the README for a one-line fix before running the script.
-
-[View Python script](https://github.com/jimit12/Salary-Prediction-with-Simple-Linear-Regression/blob/main/1.py)
-
-## [Student score prediction](https://github.com/jimit12/student-score-prediction-with-Supervised-ML)
-
-Use study hours to predict exam scores. The notebook shows how a model fitted to eight observations produces a 92.44% estimate for 9.25 hours of study.
-
-[Open notebook](https://github.com/jimit12/student-score-prediction-with-Supervised-ML/blob/main/TASK1.ipynb)
-
-## [Microphone speech recognition](https://github.com/jimit12/Microphone-Speech-Recognition)
-
-Capture one spoken phrase and send it to Google's speech recognition service for transcription. See the README for microphone setup and a one-line fix to initialize the recognizer.
-
-[View Python script](https://github.com/jimit12/Microphone-Speech-Recognition/blob/master/audio_to_speech.py)
+8. **[Microphone Speech Recognition](https://github.com/jimit12/Microphone-Speech-Recognition)** · `Python` `SpeechRecognition` `PyAudio`<br>
+   Transcribes a spoken phrase using Google’s speech recognition service. · [Script](https://github.com/jimit12/Microphone-Speech-Recognition/blob/master/audio_to_speech.py)
 
 ---
 

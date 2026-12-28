@@ -2,60 +2,64 @@
 
 **Java Developer | Spring Boot | Backend Engineering | AI Agents**
 
-I build backend systems for retail. My work spans [inventory planning](https://github.com/jimit12/jimit12/blob/main/projects/ai-agents.md#inventory-optimization-agent), [gift card payments](https://github.com/jimit12/jimit12/blob/main/projects/java-development.md#gift-card-payments) and [shared authentication](https://github.com/jimit12/jimit12/blob/main/projects/java-development.md#shared-authentication).
-
-On one point-of-sale system, I replaced repeated searches with a Java `HashMap`, cutting lookup time from about **5 seconds to 10 milliseconds**.
+I build retail software for inventory planning, checkout and authentication.
 
 ### Projects
 
-| Category | Explore |
-| --- | --- |
-| 🤖 AI Agents | [View projects →](https://github.com/jimit12/jimit12/blob/main/projects/ai-agents.md) |
-| ☕ Java Development | [View projects →](https://github.com/jimit12/jimit12/blob/main/projects/java-development.md) |
-| 🧠 Machine Learning | [View projects →](https://github.com/jimit12/jimit12/blob/main/projects/machine-learning.md) |
-| 🏗️ System Design | [View projects →](https://github.com/jimit12/jimit12/blob/main/projects/system-design.md) |
-| 📊 Data Analysis | [View projects →](https://github.com/jimit12/jimit12/blob/main/projects/data-analysis.md) |
+#### 🤖 [AI Agents →](https://github.com/jimit12/jimit12/blob/main/projects/ai-agents.md)
 
-### AI Agents
+1. **[Inventory Optimization Agent](https://github.com/jimit12/jimit12/blob/main/projects/work/inventory-optimization-agent.md)** · `SAP`<br>
+   Recommends stock levels based on sales, warehouse inventory and supplier delays.
 
-#### Inventory optimization agent
+#### ☕ [Java Development →](https://github.com/jimit12/jimit12/blob/main/projects/java-development.md)
 
-How much stock should a store reorder when a supplier is running late? I built an agent that uses SAP sales and inventory data to weigh sales velocity, reorder points, supplier delays and available warehouse stock.
+2. **[Gift Card Payments](https://github.com/jimit12/jimit12/blob/main/projects/work/gift-card-payments.md)** · `Java` `Spring Boot`<br>
+   Supported 20,000+ gift card transactions per month at retail checkouts.
 
-The agent checks each recommendation against business rules and records it in an audit trail for the operations team to review.
+3. **[Shared Authentication](https://github.com/jimit12/jimit12/blob/main/projects/work/shared-authentication.md)** · `Java` `Spring Boot` `Angular` `TypeScript`<br>
+   Gives three applications a single sign-in flow with one-time codes and passkeys.
 
-### Java Development
+4. **[Checkout Lookup Optimization](https://github.com/jimit12/jimit12/blob/main/projects/work/checkout-performance.md)** · `Java` `HashMap`<br>
+   Reduced a point-of-sale lookup from about 5 seconds to 10 milliseconds.
 
-#### Gift card payments
+#### 🧠 [Machine Learning →](https://github.com/jimit12/jimit12/blob/main/projects/machine-learning.md)
 
-My Spring Boot checkout plugin supported **20,000+ gift card transactions per month**, including activations, balance checks, redemptions and returns.
+5. **[Startup Profit Prediction](https://github.com/jimit12/Startup-Profit-Prediction-with-Multiple-Linear-Regression)** · `Python` `scikit-learn` `statsmodels`<br>
+   Models profit using spending and location, then examines R&D spending alone.
 
-#### Shared authentication
+6. **[Salary Prediction](https://github.com/jimit12/Salary-Prediction-with-Simple-Linear-Regression)** · `Python` `scikit-learn` `Matplotlib`<br>
+   Estimates salary from years of experience and plots the fit against test data.
 
-I paired Spring Boot REST APIs with a reusable Angular login widget written in TypeScript. I integrated the service into **three applications** with support for one-time codes and passkeys.
+7. **[Student Score Prediction](https://github.com/jimit12/student-score-prediction-with-Supervised-ML)** · `Python` `pandas` `scikit-learn`<br>
+   Uses study hours to predict student scores with linear regression.
 
-### Machine Learning
+8. **[Microphone Speech Recognition](https://github.com/jimit12/Microphone-Speech-Recognition)** · `Python` `SpeechRecognition` `PyAudio`<br>
+   Transcribes a spoken phrase using Google’s speech recognition service.
 
-- [Startup profit prediction](https://github.com/jimit12/Startup-Profit-Prediction-with-Multiple-Linear-Regression) — Compare a regression model using spending and location with one using R&D spending alone.
-- [Salary prediction](https://github.com/jimit12/Salary-Prediction-with-Simple-Linear-Regression) — Estimate salary from years of experience and check the predictions against 10 salaries set aside for testing.
-- [Student score prediction](https://github.com/jimit12/student-score-prediction-with-Supervised-ML) — See how eight training examples lead to a predicted score of 92.44% for 9.25 hours of study.
-- [Microphone speech recognition](https://github.com/jimit12/Microphone-Speech-Recognition) — Capture a spoken phrase in Python and transcribe it using Google's speech recognition service.
+#### 🏗️ [System Design →](https://github.com/jimit12/jimit12/blob/main/projects/system-design.md)
 
-### System Design
+9. **[Data Synchronization Platform](https://github.com/jimit12/jimit12/blob/main/projects/work/data-synchronization.md)** · `PySpark` `PostgreSQL` `Docker` `SAP OData`<br>
+   Maps fields between systems and runs data synchronization jobs.
 
-#### Data synchronization platform
+10. **[QR Code Complaint Intake](https://github.com/jimit12/jimit12/blob/main/projects/work/complaint-intake.md)** · `Node.js` `Express` `PostgreSQL` `Amazon S3`<br>
+    Opens a location-specific complaint form and routes submissions for review.
 
-I built a platform that lets teams connect source and destination systems, inspect schemas, map fields and run synchronization jobs. The platform uses SAP OData, PySpark, PostgreSQL and Docker.
+#### 📊 [Data Analysis →](https://github.com/jimit12/jimit12/blob/main/projects/data-analysis.md)
 
-#### QR code complaint intake
+11. **[Customer Revenue and Retention](https://github.com/jimit12/customer-revenue-and-retention)** · `Python` `pandas` `Jupyter`<br>
+    Examines how revenue rose 22.1% in 2017 while customer retention fell.
 
-Scanning a QR code opens a complaint form for the correct location. I used Node.js, Express, PostgreSQL and Amazon S3 to collect submissions and route them to the right review workflow.
+12. **[Loan Data Analysis](https://github.com/jimit12/Loan-Data-Analysis)** · `Python` `pandas` `Seaborn`<br>
+    Compares interest rates across homeownership groups in 10,000 loan records.
 
-### Data Analysis
+13. **[Hotel Booking Analysis](https://github.com/jimit12/Hotel_Booking_Analysis_in_Python)** · `Python` `pandas` `Plotly`<br>
+    Compares cancellations, room rates and stay lengths at city and resort hotels.
 
-- [Customer revenue and retention](https://github.com/jimit12/customer-revenue-and-retention) — How did revenue grow 22.1% in 2017 while retention fell from 25.8% to 10.2%?
-- [Loan data analysis](https://github.com/jimit12/Loan-Data-Analysis) — Compare interest rates across homeownership groups in a sample of 10,000 loans.
-- [Hotel bookings](https://github.com/jimit12/Hotel_Booking_Analysis_in_Python) — Compare cancellation rates for city hotels (41.8%) and resorts (27.8%) in this sample.
-- [Amazon review sentiment](https://github.com/jimit12/amazon-review-sentiment-analysis) — Analyze sentiment, word frequency and star ratings across 568,454 food reviews with TextBlob and NLTK.
-- [COVID-19 trends](https://github.com/jimit12/covid-19-trend-analysis-with-panda) — Chart global and country-level trends from January to July 2020 with pandas and Plotly.
-- [Seaborn chart guide](https://github.com/jimit12/seaborn-visualization-guide) — Compare histograms, box plots and scatter plots to choose a chart for a given question.
+14. **[Amazon Review Sentiment](https://github.com/jimit12/amazon-review-sentiment-analysis)** · `Python` `TextBlob` `NLTK`<br>
+    Analyzes sentiment and word frequency across 568,454 food reviews.
+
+15. **[COVID-19 Trends](https://github.com/jimit12/covid-19-trend-analysis-with-panda)** · `Python` `pandas` `Plotly`<br>
+    Charts cases, recoveries and deaths by country from January to July 2020.
+
+16. **[Seaborn Chart Guide](https://github.com/jimit12/seaborn-visualization-guide)** · `Python` `Seaborn` `Matplotlib`<br>
+    Compares histograms, box plots and scatter plots on the same data.

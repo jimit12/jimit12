@@ -1,20 +1,9 @@
 [← Jimit Mehta](https://github.com/jimit12)
 
-# AI Agents
+# 🤖 AI Agents
 
-## Inventory optimization agent
-
-**How much stock should a store reorder when a supplier is running late?**
-
-I built an agent that recommends stock levels for stores, warehouses and distribution centers. It combines sales and inventory records from SAP with supplier delays and warehouse availability.
-
-| Decision | What the agent considers |
-| --- | --- |
-| When to reorder | How quickly an item sells and how close stock is to its reorder point |
-| How much to replenish | Available stock, demand and supplier delays |
-| How to review a recommendation | Business rules check the recommendation, and an audit trail records it for the operations team. |
-
-For example, two stores can have the same number of units on the shelf. If one sells through its stock faster, it may need to reorder sooner. The agent considers those differences when it recommends stock levels.
+1. **[Inventory Optimization Agent](https://github.com/jimit12/jimit12/blob/main/projects/work/inventory-optimization-agent.md)** · `SAP`<br>
+   Recommends stock levels based on sales, warehouse inventory and supplier delays.
 
 ---
 

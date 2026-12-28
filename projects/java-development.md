@@ -1,18 +1,15 @@
 [← Jimit Mehta](https://github.com/jimit12)
 
-# Java Development
+# ☕ Java Development
 
-## Gift card payments
+2. **[Gift Card Payments](https://github.com/jimit12/jimit12/blob/main/projects/work/gift-card-payments.md)** · `Java` `Spring Boot`<br>
+   Supported 20,000+ gift card transactions per month at retail checkouts.
 
-I built a Spring Boot plugin that supported **20,000+ gift card transactions per month** at retail checkouts. Cashiers could activate a card, check its balance, apply the balance to a purchase and process a return.
+3. **[Shared Authentication](https://github.com/jimit12/jimit12/blob/main/projects/work/shared-authentication.md)** · `Java` `Spring Boot` `Angular` `TypeScript`<br>
+   Gives three applications a single sign-in flow with one-time codes and passkeys.
 
-## Shared authentication
-
-I built a sign-in service that **three applications** could share. Spring Boot REST APIs handle authentication, and a reusable Angular widget written in TypeScript provides the sign-in interface. The service supports one-time codes and passkeys.
-
-## Checkout performance
-
-I replaced repeated searches with a Java `HashMap` lookup. That reduced one point-of-sale lookup from about **5 seconds to 10 milliseconds**.
+4. **[Checkout Lookup Optimization](https://github.com/jimit12/jimit12/blob/main/projects/work/checkout-performance.md)** · `Java` `HashMap`<br>
+   Reduced a point-of-sale lookup from about 5 seconds to 10 milliseconds.
 
 ---
 
