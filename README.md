@@ -10,6 +10,9 @@ I build backend systems for retail and use Python for machine learning and data 
 
 - [LangChain](https://github.com/jimit12/jimit12/blob/main/projects/ai-agents/langchain.md) · *Currently learning*
 
+  1. **[AI Chatbot with Groq](https://github.com/jimit12/langchain-google-search-agent-bot)** · `LangChain` `Groq` `Streamlit`<br>
+     Can search Google for current information and answer follow-up questions in the same chat.
+
 ---
 
 #### ☕ [Java Development →](https://github.com/jimit12/jimit12/blob/main/projects/java-development.md)
