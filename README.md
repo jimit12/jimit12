@@ -8,6 +8,8 @@ I build backend systems for retail and use Python for machine learning and data 
 
 #### 🤖 [AI Agents →](https://github.com/jimit12/jimit12/blob/main/projects/ai-agents.md)
 
+- [LangChain](https://github.com/jimit12/jimit12/blob/main/projects/ai-agents/langchain.md) · *Currently learning*
+
 #### ☕ [Java Development →](https://github.com/jimit12/jimit12/blob/main/projects/java-development.md)
 
 #### 🧠 [Machine Learning →](https://github.com/jimit12/jimit12/blob/main/projects/machine-learning.md)
