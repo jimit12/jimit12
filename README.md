@@ -10,7 +10,11 @@ I build backend systems for retail and use Python for machine learning and data 
 
 - [LangChain](https://github.com/jimit12/jimit12/blob/main/projects/ai-agents/langchain.md) · *Currently learning*
 
+---
+
 #### ☕ [Java Development →](https://github.com/jimit12/jimit12/blob/main/projects/java-development.md)
+
+---
 
 #### 🧠 [Machine Learning →](https://github.com/jimit12/jimit12/blob/main/projects/machine-learning.md)
 
@@ -26,7 +30,11 @@ I build backend systems for retail and use Python for machine learning and data 
 4. **[Microphone Speech Recognition](https://github.com/jimit12/Microphone-Speech-Recognition)** · `Python` `SpeechRecognition` `PyAudio`<br>
    Transcribes a spoken phrase using Google’s speech recognition service.
 
+---
+
 #### 🏗️ [System Design →](https://github.com/jimit12/jimit12/blob/main/projects/system-design.md)
+
+---
 
 #### 📊 [Data Analysis →](https://github.com/jimit12/jimit12/blob/main/projects/data-analysis.md)
 
@@ -47,3 +55,5 @@ I build backend systems for retail and use Python for machine learning and data 
 
 6. **[Seaborn Chart Guide](https://github.com/jimit12/seaborn-visualization-guide)** · `Python` `Seaborn` `Matplotlib`<br>
    Compares histograms, box plots and scatter plots on the same data.
+
+---
