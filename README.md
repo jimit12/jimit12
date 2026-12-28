@@ -1,31 +1,61 @@
-# Hi, I'm Jimit Mehta 👋
+## Hi, I'm Jimit Mehta 👋
 
-I'm a **Java developer** working with **Spring Boot** on retail checkout and authentication. I've built features for gift card payments and sign-in with one-time codes and passkeys.
+**Java Developer | Spring Boot | Backend Engineering | AI Agents**
 
-I'm studying **system design** and using Python and LangChain to learn how **AI agents** choose tools and decide what to do with the results.
+I build backend systems for retail. My work spans [inventory planning](#inventory-optimization-agent), [gift card payments](#gift-card-payments) and [shared authentication](#shared-authentication).
 
-## Python projects
+On one point-of-sale system, I replaced repeated searches with a Java `HashMap`, cutting lookup time from about **5 seconds to 10 milliseconds**.
 
-[Case studies](#case-studies) · [Data analysis](#data-analysis) · [Machine learning](#machine-learning) · [Speech and text](#speech-and-text)
+### Projects
 
-### Case studies
+| Category | Explore |
+| --- | --- |
+| 🤖 AI Agents | [View projects →](#ai-agents) |
+| ☕ Java Development | [View projects →](#java-development) |
+| 🧠 Machine Learning | [View projects →](#machine-learning) |
+| 🏗️ System Design | [View projects →](#system-design) |
+| 📊 Data Analysis | [View projects →](#data-analysis) |
 
-- [Customer revenue and retention](https://github.com/jimit12/customer-revenue-and-retention) — How did revenue grow 22.1% in 2017 while customer retention fell from 25.8% to 10.2%?
-- [Loan data analysis](https://github.com/jimit12/Loan-Data-Analysis) — How did interest rates vary by homeownership status in a sample of 10,000 loans?
+### AI Agents
 
-### Data analysis
+#### Inventory optimization agent
 
-- [Hotel bookings](https://github.com/jimit12/Hotel_Booking_Analysis_in_Python) — In this sample, cancellation rates were 41.8% for city hotels and 27.8% for resorts.
-- [COVID-19 trends](https://github.com/jimit12/covid-19-trend-analysis-with-panda) — Explore global and country-level trends from January to July 2020 with pandas and Plotly.
-- [Seaborn chart guide](https://github.com/jimit12/seaborn-visualization-guide) — Choose between histograms, box plots and scatter plots using examples from the same dataset.
+How much stock should a store reorder when a supplier is running late? I built an agent that uses SAP sales and inventory data to weigh sales velocity, reorder points, supplier delays and available warehouse stock.
 
-### Machine learning
+The agent checks each recommendation against business rules and records it in an audit trail for the operations team to review.
 
-- [Startup profit prediction](https://github.com/jimit12/Startup-Profit-Prediction-with-Multiple-Linear-Regression) — Compare a model based on spending and location with one that uses R&D spending alone.
-- [Salary prediction](https://github.com/jimit12/Salary-Prediction-with-Simple-Linear-Regression) — Estimate salary from years of experience and compare the predictions with 10 salaries set aside for testing.
-- [Student score prediction](https://github.com/jimit12/student-score-prediction-with-Supervised-ML) — A model trained on eight examples predicts a score of 92.44% for 9.25 hours of study.
+### Java Development
 
-### Speech and text
+#### Gift card payments
 
-- [Amazon review sentiment](https://github.com/jimit12/amazon-review-sentiment-analysis) — Explore sentiment, word frequency and star ratings across 568,454 food reviews.
-- [Microphone speech recognition](https://github.com/jimit12/Microphone-Speech-Recognition) — Follow a spoken phrase from microphone input to a transcript using Python's SpeechRecognition library.
+My Spring Boot checkout plugin supported **20,000+ gift card transactions per month**, including activations, balance checks, redemptions and returns.
+
+#### Shared authentication
+
+I paired Spring Boot REST APIs with a reusable Angular login widget written in TypeScript. I integrated the service into **three applications** with support for one-time codes and passkeys.
+
+### Machine Learning
+
+- [Startup profit prediction](https://github.com/jimit12/Startup-Profit-Prediction-with-Multiple-Linear-Regression) — Compare a regression model using spending and location with one using R&D spending alone.
+- [Salary prediction](https://github.com/jimit12/Salary-Prediction-with-Simple-Linear-Regression) — Estimate salary from years of experience and check the predictions against 10 salaries set aside for testing.
+- [Student score prediction](https://github.com/jimit12/student-score-prediction-with-Supervised-ML) — See how eight training examples lead to a predicted score of 92.44% for 9.25 hours of study.
+- [Microphone speech recognition](https://github.com/jimit12/Microphone-Speech-Recognition) — Capture a spoken phrase in Python and transcribe it using Google's speech recognition service.
+
+### System Design
+
+#### Data synchronization platform
+
+I built a platform that lets teams connect source and destination systems, inspect schemas, map fields and run synchronization jobs. The platform uses SAP OData, PySpark, PostgreSQL and Docker.
+
+#### QR code complaint intake
+
+Scanning a QR code opens a complaint form for the correct location. I used Node.js, Express, PostgreSQL and Amazon S3 to collect submissions and route them to the right review workflow.
+
+### Data Analysis
+
+- [Customer revenue and retention](https://github.com/jimit12/customer-revenue-and-retention) — How did revenue grow 22.1% in 2017 while retention fell from 25.8% to 10.2%?
+- [Loan data analysis](https://github.com/jimit12/Loan-Data-Analysis) — Compare interest rates across homeownership groups in a sample of 10,000 loans.
+- [Hotel bookings](https://github.com/jimit12/Hotel_Booking_Analysis_in_Python) — Compare cancellation rates for city hotels (41.8%) and resorts (27.8%) in this sample.
+- [Amazon review sentiment](https://github.com/jimit12/amazon-review-sentiment-analysis) — Analyze sentiment, word frequency and star ratings across 568,454 food reviews with TextBlob and NLTK.
+- [COVID-19 trends](https://github.com/jimit12/covid-19-trend-analysis-with-panda) — Chart global and country-level trends from January to July 2020 with pandas and Plotly.
+- [Seaborn chart guide](https://github.com/jimit12/seaborn-visualization-guide) — Compare histograms, box plots and scatter plots to choose a chart for a given question.
