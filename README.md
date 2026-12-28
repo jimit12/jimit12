@@ -2,7 +2,7 @@
 
 **Java Developer | Spring Boot | Backend Engineering | AI Agents**
 
-I build backend systems for retail. My work spans [inventory planning](#inventory-optimization-agent), [gift card payments](#gift-card-payments) and [shared authentication](#shared-authentication).
+I build backend systems for retail. My work spans [inventory planning](https://github.com/jimit12/jimit12/blob/main/projects/ai-agents.md#inventory-optimization-agent), [gift card payments](https://github.com/jimit12/jimit12/blob/main/projects/java-development.md#gift-card-payments) and [shared authentication](https://github.com/jimit12/jimit12/blob/main/projects/java-development.md#shared-authentication).
 
 On one point-of-sale system, I replaced repeated searches with a Java `HashMap`, cutting lookup time from about **5 seconds to 10 milliseconds**.
 
@@ -10,11 +10,11 @@ On one point-of-sale system, I replaced repeated searches with a Java `HashMap`,
 
 | Category | Explore |
 | --- | --- |
-| 🤖 AI Agents | [View projects →](#ai-agents) |
-| ☕ Java Development | [View projects →](#java-development) |
-| 🧠 Machine Learning | [View projects →](#machine-learning) |
-| 🏗️ System Design | [View projects →](#system-design) |
-| 📊 Data Analysis | [View projects →](#data-analysis) |
+| 🤖 AI Agents | [View projects →](https://github.com/jimit12/jimit12/blob/main/projects/ai-agents.md) |
+| ☕ Java Development | [View projects →](https://github.com/jimit12/jimit12/blob/main/projects/java-development.md) |
+| 🧠 Machine Learning | [View projects →](https://github.com/jimit12/jimit12/blob/main/projects/machine-learning.md) |
+| 🏗️ System Design | [View projects →](https://github.com/jimit12/jimit12/blob/main/projects/system-design.md) |
+| 📊 Data Analysis | [View projects →](https://github.com/jimit12/jimit12/blob/main/projects/data-analysis.md) |
 
 ### AI Agents
 
