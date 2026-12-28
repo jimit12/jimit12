@@ -13,8 +13,8 @@ I build backend systems for retail and use Python for machine learning and data 
   1. **[AI Chatbot with Groq](https://github.com/jimit12/langchain-google-search-agent-bot)** · `LangChain` `Groq` `Streamlit`<br>
      Can search Google for current information and answer follow-up questions in the same chat.
 
-  2. **[TaskBot · SQL AI Agent](https://github.com/jimit12/sql-ai-agent)** · `LangChain` `SQLite` `Streamlit`<br>
-     Turns chat requests into SQL to add, list, update, or delete tasks.
+  2. **[Talk to SQL · Query Your Database in Plain English](https://github.com/jimit12/sql-ai-agent)** · `Python` `LangChain` `SQLite` `Streamlit`<br>
+     Ask “Which tasks are pending?” or say “Mark my gym task complete.” The agent turns your request into SQL, runs it against SQLite, and shows the result in chat.
 
 ---
 
