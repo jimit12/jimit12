@@ -16,6 +16,9 @@ I build backend systems for retail and use Python for machine learning and data 
   2. **[Talk to SQL · Query Your Database in Plain English](https://github.com/jimit12/sql-ai-agent)** · `Python` `LangChain` `SQLite` `Streamlit`<br>
      Ask “Which tasks are pending?” or say “Mark my gym task complete.” The agent turns your request into SQL, runs it against SQLite, and shows the result in chat.
 
+  3. **[Talk to PDFs · A Multi-PDF RAG Agent](https://github.com/jimit12/multi-pdf-rag-agent)** · `Python` `LangChain` `OpenAI` `Streamlit`<br>
+     Searches across uploaded PDFs to answer questions and follow-ups using relevant passages.
+
 ---
 
 #### ☕ [Java Development →](https://github.com/jimit12/jimit12/blob/main/projects/java-development.md)
