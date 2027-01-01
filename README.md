@@ -19,6 +19,11 @@ I build backend systems for retail and use Python for machine learning and data 
   3. **[Talk to PDFs · A Multi-PDF RAG Agent](https://github.com/jimit12/multi-pdf-rag-agent)** · `Python` `LangChain` `OpenAI` `Streamlit`<br>
      Searches across uploaded PDFs to answer questions and follow-ups using relevant passages.
 
+- [LangGraph](https://github.com/jimit12/jimit12/blob/main/projects/ai-agents/langgraph.md)
+
+  1. **[LangGraph Multi-Agent Router](https://github.com/jimit12/multi-ai-agent-in-langgraph)** · `Python` `LangGraph` `Groq`<br>
+     Routes questions to coding, Google Search, or live weather using a Groq classifier and LangGraph conditional edges.
+
 ---
 
 #### ☕ [Java Development →](https://github.com/jimit12/jimit12/blob/main/projects/java-development.md)
