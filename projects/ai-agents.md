@@ -12,6 +12,7 @@
 - [LangGraph](https://github.com/jimit12/jimit12/blob/main/projects/ai-agents/langgraph.md)
 
   1. [LangGraph Multi-Agent Router](https://github.com/jimit12/multi-ai-agent-in-langgraph) — Routes questions to coding, Google Search, or live weather using a Groq classifier and LangGraph conditional edges.
+  2. [PDF Q&A with LangGraph](https://github.com/jimit12/RAG_based_QnA_with_Langgraph) — Retrieves passages from a PDF and exposes the context used to generate each answer.
 
 ---
 

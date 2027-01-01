@@ -23,6 +23,8 @@ I build backend systems for retail and use Python for machine learning and data 
 
   1. **[LangGraph Multi-Agent Router](https://github.com/jimit12/multi-ai-agent-in-langgraph)** · `Python` `LangGraph` `Groq`<br>
      Routes questions to coding, Google Search, or live weather using a Groq classifier and LangGraph conditional edges.
+  2. **[PDF Q&A with LangGraph](https://github.com/jimit12/RAG_based_QnA_with_Langgraph)** · `Python` `LangGraph` `OpenAI`<br>
+     Retrieves passages from a PDF and exposes the context used to generate each answer.
 
 ---
 
